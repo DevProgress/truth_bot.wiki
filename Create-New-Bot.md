@@ -1,4 +1,4 @@
-1. Create a new twitter account. DO NOT USE YOUR OWN PERSONAL ACCOUNT.
+1. Create a new twitter account. DO NOT USE YOUR OWN PERSONAL ACCOUNT. Google Voice works perfectly for the phone number.
 2. Go to https://dev.twitter.com/apps
 3. Click create new app
 4. Enter any name, description and website (like google)
